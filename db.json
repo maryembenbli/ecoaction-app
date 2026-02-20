@@ -1,0 +1,83 @@
+{
+  "missions": [
+    {
+      "id": "1",
+      "title": "Nettoyage plage",
+      "description": "Collecte des déchets + tri.",
+      "category": "beach",
+      "dateISO": "2026-02-20T09:00:00Z",
+      "location": "Nice",
+      "totalSlots": 20,
+      "takenSlots": 8
+    },
+    {
+      "id": "2",
+      "title": "Plantation arbres",
+      "description": "Reboisement participatif.",
+      "category": "trees",
+      "dateISO": "2026-02-22T10:00:00Z",
+      "location": "Paris",
+      "totalSlots": 30,
+      "takenSlots": 12
+    },
+    {
+      "id": "3",
+      "title": "Atelier zéro déchet",
+      "description": "Réduction plastique.",
+      "category": "workshop",
+      "dateISO": "2026-02-25T14:00:00Z",
+      "location": "Tunis",
+      "totalSlots": 15,
+      "takenSlots": 3
+    }
+  ],
+  "users": [
+    {
+      "id": "1771547318020_a212850448a94",
+      "name": "Green User",
+      "email": "test@green.com"
+    },
+    {
+      "id": "37ac",
+      "name": "aa",
+      "email": "a@g.c"
+    },
+    {
+      "id": "34eb",
+      "name": "meryem",
+      "email": "meryem@g.c"
+    }
+  ],
+  "participations": [
+    {
+      "id": "1771547336107_00f17107ce58",
+      "userId": "1771547318020_a212850448a94",
+      "missionId": "1",
+      "createdAtISO": "2026-02-20T00:28:56.107Z"
+    },
+    {
+      "id": "ea02",
+      "userId": "1771547318020_a212850448a94",
+      "missionId": "2",
+      "createdAtISO": "2026-02-20T01:00:32.347Z"
+    },
+    {
+      "id": "c844",
+      "userId": "37ac",
+      "missionId": "1",
+      "createdAtISO": "2026-02-20T01:13:30.457Z"
+    },
+    {
+      "id": "0189",
+      "userId": "34eb",
+      "missionId": "1",
+      "createdAtISO": "2026-02-20T01:17:57.523Z"
+    },
+    {
+      "id": "1169",
+      "userId": "34eb",
+      "missionId": "2",
+      "createdAtISO": "2026-02-20T01:18:04.501Z"
+    }
+  ]
+}
